@@ -1,6 +1,6 @@
 {
-  "version": 202612130,
-  "spiffs_version": 202612130,
+  "version": 202612131,
+  "spiffs_version": 202612131,
   "force_restart": false,
   "max_bright": 100,
   "fade_in_ochtend": true,
